@@ -13,6 +13,6 @@ I build web apps and desktop tools, and look after the servers and networks they
 
 ### [Coremon Creatures](https://github.com/KerrhinDev/coremon-creatures)
 
-A Minecraft mod that adds 3,100 original creatures to Cobblemon: 1,000 families with two evolutions each, and 100 legendaries.
+A Minecraft mod that adds 1,956 original creatures to Cobblemon: 623 evolution lines and 93 legendaries.
 
 <p align="center"><a href="https://github.com/KerrhinDev/coremon-creatures"><img src="assets/coremon-creatures.jpg" alt="Coremon Creatures"></a></p>
